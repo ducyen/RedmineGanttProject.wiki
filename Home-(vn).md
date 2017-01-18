@@ -21,3 +21,9 @@ Và edit các hạng mục như dưới đây:
 
 | Hạng mục | Ý nghĩa | Giá trị |
 | PATH | Đường dẫn hệ thống | Cần thêm vị trí Java |
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
