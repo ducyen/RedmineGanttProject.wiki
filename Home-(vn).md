@@ -15,4 +15,9 @@ Tham khảo sample kèm theo chương trình có tên BuildAHouse dưới đây:
 
 Mở file batch BuldAHouse_Common.bat:
 
-![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/BatchFiles.PNG)
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/SettingsCommon.PNG)
+
+Và edit các hạng mục như dưới đây:
+
+| Hạng mục | Ý nghĩa | Giá trị |
+| PATH | Đường dẫn hệ thống | Cần thêm vị trí Java |
