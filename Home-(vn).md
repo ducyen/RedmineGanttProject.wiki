@@ -2,7 +2,17 @@
 
 ## Tạo một dự án trên Redmine
 
-Và thêm các đầu việc từ Redmine mà không cần thiết phải thiết lập lịch ngay
+Và thêm các đầu việc từ Redmine mà không cần thiết phải thiết lập lịch (ngày bắt đầu, ngày kết thúc, thứ tự...) ngay, như dưới đây:
 
 ![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/IssuesListBefore.png)
 
+## Sửa các thiết lập
+
+Tải chương trình RedmineGanttProject về (tạm thời download/clone từ Repository nhé :hear_no_evil: )
+Tham khảo sample kèm theo chương trình có tên BuildAHouse dưới đây:
+
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/BatchFiles.PNG)
+
+Mở file batch BuldAHouse_Common.bat:
+
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/BatchFiles.PNG)
