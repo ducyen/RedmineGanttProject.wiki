@@ -29,3 +29,8 @@ Và edit các hạng mục như dưới đây:
 | GANTTPROJ_FILE | Tên file GanttProject | Tên file GanttProject |
 | PROJECTS | Các project muốn load | Tên các projects, ngăn cách bởi dấu phẩy |
 | START_DATE | Ngày bắt đầu | Nếu issue chưa được chỉ định ngày b.đầu/k.thúc thì đây sẽ là giá trị mặc định |
+
+Cách xác định API_KEY, là mã trong khung đỏ trên hình dưới đây:
+
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/GetAPIKey.PNG)
+
