@@ -21,7 +21,7 @@ Và edit các hạng mục như dưới đây:
 
 
 | Hạng mục | Ý nghĩa | Giá trị |
-| ------------- |:-------------:| -----:|
+| ------------- | ------------- | ----- |
 | PATH | Đường dẫn hệ thống | Cần thêm vị trí Java |
 | JAVA_FLAGS      | Thông số chương trình | Thêm chỉ định Proxy (nếu cần) |
 | API_KEY | Mã User để truy cập Redmine  | Xem hình bên dưới để lấy |
