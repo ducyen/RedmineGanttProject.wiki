@@ -23,5 +23,9 @@ Và edit các hạng mục như dưới đây:
 | Hạng mục | Ý nghĩa | Giá trị |
 | ------------- |:-------------:| -----:|
 | PATH | Đường dẫn hệ thống | Cần thêm vị trí Java |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| JAVA_FLAGS      | Thông số chương trình | Thêm chỉ định Proxy (nếu cần) |
+| API_KEY | Mã User để truy cập Redmine  | Xem hình bên dưới để lấy |
+| REDMINE_URL | Địa chỉ Redmine Server | Địa chỉ Redmine Server |
+| GANTTPROJ_FILE | Tên file GanttProject | Tên file GanttProject |
+| PROJECTS | Các project muốn load | Tên các projects, ngăn cách bởi dấu phẩy |
+| START_DATE | Ngày bắt đầu | Nếu issue chưa được chỉ định ngày b.đầu/k.thúc thì đây sẽ là giá trị mặc định |
