@@ -5,7 +5,7 @@
 Và thêm các đầu việc từ Redmine mà không cần thiết phải thiết lập lịch (ngày bắt đầu, ngày kết thúc, thứ tự...) ngay, như dưới đây:
 
 Hình 1:
-![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/IssuesListBefore.png)
+![](https://raw.githubusercontent.com/ducyen/RedmineGanttProject/a0fac88b5ae9ac77ba829365cb111fb187991a47/docs/IssuesListBefore.png)
  
 
 ## Sửa các thiết lập
