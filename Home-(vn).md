@@ -9,7 +9,7 @@ Là công cụ scheduling kiểu WYSIWYG
 
 ### RedmineGanttProject
 
-Là công cụ cử Đức mỗ, dùng để truyền dữ liệu giữa Redmine và GanttProject.
+Là công cụ của Đức mỗ, dùng để truyền dữ liệu giữa Redmine và GanttProject.
 Chưa đóng gói cụ thể, tốt nhất là cứ ôm ở đây về:
 [https://github.com/ducyen/RedmineGanttProject](https://github.com/ducyen/RedmineGanttProject)
 
@@ -87,7 +87,7 @@ Hình 9:
 Sau đó, tùy vào vai trò mà chạy 'BuildAHouse_Save.bat' hay 'BuildAHouse_Save_Ldr.bat' để lưu data lên Redmine, sẽ cho kết quả như dưới:
 
 Hình 10:
-![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/GanttProjAfter.png)
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/IssuesListAfter.png)
 
 Như vậy, các bạn đã có thể lập lịch theo ý muốn, với hàng chục hạng mục nếu thích, một các trực quan và hiệu suất cao.
 Chúc một ngày làm việc vui vẻ :+1: 
