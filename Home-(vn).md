@@ -40,3 +40,14 @@ Cách xác định API_KEY, là mã trong khung đỏ trên hình dưới đây:
 Hình 5:
 ![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/GetAPIKey.PNG)
 
+Thành viên dự án được chỉ định trong batch file dưới đây (chỗ ASSIGNEE):
+
+Hình 6:
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/SettingsSpecific.PNG)
+
+Cụ thể
+| Batch file | Dành cho | Giá trị ASSIGNEE | Mục đích |
+| --- | --- | --- | --- |
+| BuildAHouse_Load.bat | Mọi thành viên | Có thể chỉ định nhiều member, ngăn bởi dấu phẩy | Dùng để load dữ liệu từ Redmine xuống file GanttProject |
+| BuildAHouse_Save.bat | Mọi thành viên | Tên fullname của thành viên, KHÔNG THỂ CHỈ ĐỊNH NHIỀU | Dùng đẻ lưu issue của thành viên đó lên Redmine |
+| BuildAHouse_Save_Ldr.bat | Dự án trưởng | Luôn là dấu hoa thị (*) | Dùng đẻ lưu issue của mọi thành viên đó lên Redmine |
