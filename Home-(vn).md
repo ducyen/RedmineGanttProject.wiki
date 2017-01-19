@@ -15,15 +15,13 @@ Tham khảo sample kèm theo chương trình có tên BuildAHouse dưới đây:
 
 Mở file batch BuldAHouse_Common.bat:
 
-![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/SettingsCommon.PNG)
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/SettingsGeneral.PNG)
 
 Và edit các hạng mục như dưới đây:
 
-| Hạng mục | Ý nghĩa | Giá trị |
-| PATH | Đường dẫn hệ thống | Cần thêm vị trí Java |
 
-| Tables        | Are           | Cool  |
+| Hạng mục | Ý nghĩa | Giá trị |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| PATH | Đường dẫn hệ thống | Cần thêm vị trí Java |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
