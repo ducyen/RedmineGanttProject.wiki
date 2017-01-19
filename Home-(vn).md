@@ -1,5 +1,18 @@
 # Hướng dẫn sử dụng RedmineGanttProject
 
+## Down load các tools cần thiết
+
+### GanttProject
+
+Là công cụ scheduling kiểu WYSIWYG
+[http://www.ganttproject.biz/](http://www.ganttproject.biz/)
+
+### RedmineGanttProject
+
+Là công cụ cử Đức mỗ, dùng để truyền dữ liệu giữa Redmine và GanttProject.
+Chưa đóng gói cụ thể, tốt nhất là cứ ôm ở đây về:
+[https://github.com/ducyen/RedmineGanttProject](https://github.com/ducyen/RedmineGanttProject)
+
 ## Tạo một dự án trên Redmine
 
 Và thêm các đầu việc từ Redmine mà không cần thiết phải thiết lập lịch (ngày bắt đầu, ngày kết thúc, thứ tự...) ngay, như dưới đây:
@@ -61,4 +74,20 @@ Chạy file 'BuildAHouse_Load.bat', xác nhận log xem có lỗi gì không, n�
 Hình 7:
 ![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/CmdLoadEnd.png)
 
-Mở file GanttProject:
+Mở file GanttProject, sẽ thấy các hạng mục Issue đã được load về:
+
+Hình 8:
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/GanttProjBefore.png)
+
+Dùng cái óc thông thái của bạn để sửa lịch sao cho tối ưu (ngày bắt đầu, kết thúc, quan hệ trước sau, phần trăm hoàn thành, thêm bớt Holyday...), như kêt quả dưới đây:
+
+Hình 9:
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/GanttProjAfter.png)
+
+Sau đó, tùy vào vai trò mà chạy 'BuildAHouse_Save.bat' hay 'BuildAHouse_Save_Ldr.bat' để lưu data lên Redmine, sẽ cho kết quả như dưới:
+
+Hình 10:
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/GanttProjAfter.png)
+
+Như vậy, các bạn đã có thể lập lịch theo ý muốn, với hàng chục hạng mục nếu thích, một các trực quan và hiệu suất cao.
+Chúc một ngày làm việc vui vẻ :+1: 
