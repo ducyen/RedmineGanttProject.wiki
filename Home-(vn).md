@@ -7,7 +7,6 @@ Và thêm các đầu việc từ Redmine mà không cần thiết phải thiế
 Hình 1:
 ![](https://raw.githubusercontent.com/ducyen/RedmineGanttProject/a0fac88b5ae9ac77ba829365cb111fb187991a47/docs/IssuesListBefore.png)
  
-
 ## Sửa các thiết lập
 
 Hình 2:
@@ -51,5 +50,15 @@ Cụ thể
 | --- | --- | --- | --- |
 | BuildAHouse_Load.bat | Mọi thành viên | Có thể chỉ định nhiều member, ngăn bởi dấu phẩy | Dùng để load dữ liệu từ Redmine xuống file GanttProject |
 | BuildAHouse_Save.bat | Mọi thành viên | Tên fullname của thành viên, KHÔNG THỂ CHỈ ĐỊNH NHIỀU | Dùng đẻ lưu issue của thành viên đó lên Redmine |
-| BuildAHouse_Save_Ldr.bat | Dự án trưởng | Luôn là dấu hoa thị (*) | Dùng đẻ lưu issue của mọi thành viên đó lên Redmine |
+| BuildAHouse_Save_Ldr.bat | Dự án trưởng | Luôn là dấu hoa thị (*) | Dùng đẻ lưu issue của mọi thành viên lên Redmine |
 
+Đến đây là xong phần thiết lập, hơi vất tí nhưng chỉ cần làm 1 lần khi khởi công dự án thôi.
+
+## Lập lịch làm việc theo kiểu WYSIWUG (Cái bạn thấy là cái bạn có)
+
+Chạy file 'BuildAHouse_Load.bat', xác nhận log xem có lỗi gì không, nếu thành công sẽ có dạng dưới đây:
+
+Hình 7:
+![](https://github.com/ducyen/RedmineGanttProject/blob/master/docs/CmdLoadEnd.png)
+
+Mở file GanttProject:
